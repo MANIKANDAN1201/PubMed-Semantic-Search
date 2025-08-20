@@ -1,0 +1,11 @@
+streamlit>=1.33.0
+biopython>=1.84
+transformers>=4.42.0
+torch>=2.2.0
+faiss-cpu>=1.7.4
+sentence-transformers>=2.7.0
+tqdm>=4.66.0
+numpy>=1.26.0
+pandas>=2.2.0
+huggingface-hub>=0.23.0
+scikit-learn>=1.4.0
